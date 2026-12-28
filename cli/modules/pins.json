@@ -1,8 +1,8 @@
 {
   "uv": {
-    "version": "0.13.10",
-    "url": "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-installer.sh",
-    "sha256": "51781aafe6950cc659f79873e1bdca55fbb9da6e0ef650bf98093a0f0aaaf453"
+    "version": "0.14.0",
+    "url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-installer.sh",
+    "sha256": "1cf969be5fcc047c827961e3d01261692caa370a456a3c422cdb1e8baed247f3"
   },
   "pyenv": {
     "version": "bdd89156f0e591558ca901c5984387dd993157f9",
@@ -10,9 +10,9 @@
     "sha256": "2bf587665219d2ed3e262fc2c3d9e6843b48f64435bc489d936f03e68b5f610d"
   },
   "nvm": {
-    "version": "v0.41.0",
-    "url": "https://raw.githubusercontent.com/nvm-sh/nvm/v0.41.0/install.sh",
-    "sha256": "045932fe05f0d4247c946f2ec0ec4026dbfd8ce88a5f67ea28d8ea833227f48b"
+    "version": "v0.42.0",
+    "url": "https://raw.githubusercontent.com/nvm-sh/nvm/v0.42.0/install.sh",
+    "sha256": "0c41bdc6d7fb9aa87d07a6e2dbac8584bc0ef76d59a2bfab625a83fe36917b80"
   },
   "bun": {
     "version": "bun-v1.4.4",
@@ -30,14 +30,14 @@
     "sha256": "4207f322e10ad26b3054abe7c99dfb54da09843c8d0a50d0a82f8eff4972a0d1"
   },
   "homebrew": {
-    "version": "870ddff5dbe61d293a8b4a763090d125e59048a1",
-    "url": "https://raw.githubusercontent.com/Homebrew/install/870ddff5dbe61d293a8b4a763090d125e59048a1/install.sh",
-    "sha256": "8fd2f1a5287a7c2e3d7362924c677edcc04c5a0e16448c77132d056bc88cf1ed"
+    "version": "1df8e3f87f3a84ebc3ec2ebde1e17fcd44909b68",
+    "url": "https://raw.githubusercontent.com/Homebrew/install/1df8e3f87f3a84ebc3ec2ebde1e17fcd44909b68/install.sh",
+    "sha256": "1a3e980f037257256f665a6dd3a67091d6f760e62459ea73c1bbd2e454c6530b"
   },
   "homebrew-uninstall": {
-    "version": "870ddff5dbe61d293a8b4a763090d125e59048a1",
-    "url": "https://raw.githubusercontent.com/Homebrew/install/870ddff5dbe61d293a8b4a763090d125e59048a1/uninstall.sh",
-    "sha256": "7e5576d1200bdf4fbd1fe38513f129139473ec39f04890ff5c7f1d05480af78a"
+    "version": "1df8e3f87f3a84ebc3ec2ebde1e17fcd44909b68",
+    "url": "https://raw.githubusercontent.com/Homebrew/install/1df8e3f87f3a84ebc3ec2ebde1e17fcd44909b68/uninstall.sh",
+    "sha256": "135878e8e970e0ae72db8ee68b18a6cc99a1a43423a679d82b26943171acbb05"
   },
   "zimfw": {
     "version": "v1.21.1",
